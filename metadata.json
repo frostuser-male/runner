@@ -1,0 +1,6 @@
+{
+  "name": "Spire Runner",
+  "description": "A minimalist neon-tower endless runner built in a single self-contained HTML5 Canvas file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
